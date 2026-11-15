@@ -24,7 +24,7 @@ This Privacy Policy applies to all mobile applications developed and published b
 | **Asmaul Husna: Memory Practice** | `com.henrisusanto.asmaulhusnamemorypractice` |
 | **Ghusl: Islamic Guide to Ritual Bath** | `com.niatmandiwajib.ghusl` |
 | **Creative Island Hub** | `com.henrisusanto.creativeislandhub` |
-| **Lespri: Manajemen Bimbel** | `com.henrisusanto.lespri` |
+| **Lespri: Manajemen Bimbel** | `edu.lespri.app` |
 
 ---
 
