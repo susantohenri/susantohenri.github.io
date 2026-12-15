@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** October 31, 2026
+**Last updated:** December 15, 2026
 
 This Privacy Policy describes how **HENDRI SUSANTO** ("Developer", "we", "us", or "our") collects, uses, and discloses information in connection with your use of our mobile applications published on Google Play and made available through our website.
 
@@ -80,7 +80,7 @@ Depending on the specific application and features you use, our applications may
 
 ## 4. Children's Privacy (COPPA & Family Policy Compliance)
 
-Our applications are intended for general audiences, including families and children learning religious or educational content. We do **not** knowingly collect, solicit, or share personal identifiable information from children under the age of 13 without verifiable parental consent, where required by law.
+Our applications are intended for users aged 13 and older and are not directed to children under 13. We do **not** knowingly collect, solicit, or share personal identifiable information from children under the age of 13 without verifiable parental consent, where required by law.
 
 If you are a parent or guardian and believe that your child has provided personal information to us, please contact us immediately at `henry.dinus@gmail.com`. Upon notification, we will promptly take steps to delete such information from our records, to the extent technically feasible.
 
