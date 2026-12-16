@@ -25,6 +25,7 @@ This Privacy Policy applies to all mobile applications developed and published b
 | **Ghusl: Islamic Guide to Ritual Bath** | `com.niatmandiwajib.ghusl` |
 | **Sakubers Story** | `com.henrisusanto.creativeislandhub` |
 | **Lespri: Manajemen Bimbel** | `edu.lespri.app` |
+| [**VitMate**](https://play.google.com/store/apps/details?id=com.henrisusanto.vitmate) | `com.henrisusanto.vitmate` |
 
 ---
 
