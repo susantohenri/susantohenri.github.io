@@ -24,7 +24,7 @@ This Privacy Policy applies to all mobile applications developed and published b
 | **Asmaul Husna: Memory Practice** | `com.henrisusanto.asmaulhusnamemorypractice` |
 | **Ghusl: Islamic Guide to Ritual Bath** | `com.niatmandiwajib.ghusl` |
 | **Jajan Cuan: Ide Jualan Makanan** | `com.henrisusanto.vitmate` |
-| **Sakubers: Cerita Anak Sekolah** | `com.henrisusanto.creativeislandhub` |
+| **Sakubers: Cerita & Drama SSS** | `com.henrisusanto.creativeislandhub` |
 | **Lespri: Manajemen Bimbel** | `edu.lespri.app` |
 
 ---
